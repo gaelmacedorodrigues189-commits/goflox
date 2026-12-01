@@ -1,0 +1,1 @@
+Diretório reservado para utilitários de empacotamento, verificação e instalação.\n
